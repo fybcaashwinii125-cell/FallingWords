@@ -1,0 +1,6 @@
+{
+  "name": "Falling Words",
+  "description": "Unpredictable dual-mode reaction arcade game with random mode switching, live WPM tracking, collectible power-ups, and automatic slowdown events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
