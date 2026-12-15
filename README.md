@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Falling Words — Unpredictable Dual-Mode Reaction Arcade Game
 
 A fast-paced neon arcade game that challenges typing speed, reaction time, and presence of mind through continuously falling words, **completely unpredictable mode switching**, **live WPM tracking**, **collectible power-ups**, **automatic slowdown events**, and **dynamic speed fluctuations**.
@@ -73,3 +74,6 @@ Build for production:
 ```bash
 npm run build
 ```
+=======
+
+>>>>>>> 618afa71255a46aa8f6325f5c7b947ccb956d5d5
